@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stopwatch Web Application</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="stopwatch">
+            <h1>Stopwatch</h1>
+            
+            <div class="time-display">
+                <span id="timeDisplay">00:00:00</span>
+            </div>
+            
+            <div class="controls">
+                <button id="startBtn" class="btn btn-start">Start</button>
+                <button id="pauseBtn" class="btn btn-pause" disabled>Pause</button>
+                <button id="resetBtn" class="btn btn-reset">Reset</button>
+                <button id="lapBtn" class="btn btn-lap" disabled>Lap</button>
+            </div>
+            
+            <div class="lap-section">
+                <div class="lap-header">
+                    <h3>Lap Times</h3>
+                    <button id="exportBtn" class="btn btn-export" title="Export lap data">📊 Export</button>
+                </div>
+                <div class="lap-times" id="lapTimes">
+                    
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
